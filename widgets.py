@@ -18,7 +18,11 @@ def hotspot_image(key, image_file, spots, crop=None, height=560):
 
     spots: list of dicts {label, x, y, title, text} in original-image pixels.
     """
-    img = Image.open(ASSETS / image_file).convert("RGB")
+    path = ASSETS / image_file
+    if not path.exists():
+        st.info("Interactive drawing coming soon.")
+        return
+    img = Image.open(path).convert("RGB")
     if crop:
         img = img.crop(crop)
         spots = [dict(s, x=s["x"] - crop[0], y=s["y"] - crop[1]) for s in spots]
