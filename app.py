@@ -166,7 +166,8 @@ elif page == "Experience":
         imgs = [p for p in img_dir.glob("*") if p.suffix.lower() in IMG] if img_dir.exists() else []
         if media.exists():
             imgs += [p for p in media.glob(f"{selected}__*") if p.suffix.lower() in IMG]
-        imgs = sorted(imgs, key=lambda p: p.name.split("__")[-1])
+        imgs = sorted({p.name.split("__")[-1]: p for p in imgs}.values(),
+                      key=lambda p: p.name.split("__")[-1])
         if imgs:
             st.markdown("### Gallery")
             from PIL import Image
