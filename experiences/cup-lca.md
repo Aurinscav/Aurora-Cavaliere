@@ -9,15 +9,22 @@
 -->
 
 ## Overview
-Life cycle assessment of a **returnable plastic cup** for Gather & Gather: quantifying its environmental impact across its whole life cycle.
-<!-- Add: what the cup is compared with (e.g. single-use cups), the functional unit -->
+Life cycle assessment of a **returnable plastic cup** for Gather & Gather: does a cup that is washed and reused beat a single-use cup? The study compares two reusable systems, at **Marshgate** and **Bloomsbury**, against a **single-use baseline**.
+<!-- Add: the functional unit (e.g. 1 drink served) and the impact categories -->
+
+## System boundaries
+- **Reusable systems:** cup manufacturing → transport and distribution → café use ⇄ washing (16 cups per cycle, reused *n* times) → transportation → incineration when the cup is lost or retired. Washing needs electricity, water and detergent.
+- **Marshgate vs Bloomsbury:** the same loop, but Marshgate's washing runs on renewable electricity.
+- **Single-use baseline:** cup production → transport and distribution from China to the UK → café use (once) → transportation in North London → incineration.
 
 ## What I did
 - Life cycle assessment of a returnable plastic cup as the project's LCA expert
-<!-- Add: goal & scope, inventory data collection, impact assessment method, software (e.g. GaBi) -->
+- Defined the system boundaries for two reusable systems and a single-use baseline
+<!-- Add: inventory data collection, impact assessment method, software (e.g. GaBi) -->
 
 ## Results & impact
 <!-- e.g. after how many uses the returnable cup beats a single-use one -->
 
 ## Tools & methods
 - Life cycle assessment (ISO 14040/14044)
+- Comparative system modelling
